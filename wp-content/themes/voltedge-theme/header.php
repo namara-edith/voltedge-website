@@ -7,6 +7,11 @@
 </head>
 <body <?php body_class(); ?>>
 <header>
+    <?php wp_nav_menu( array(
+    'theme_location' => 'header-menu',
+    'container' => 'nav',
+) );
+?>
     <nav>
         <ul>
             <li><a href="<?php echo site_url('/'); ?>">Home</a></li>

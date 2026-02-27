@@ -21,4 +21,3 @@ function voltedge_register_menus() {
     ));
 }
 add_action('after_setup_theme', 'voltedge_register_menus');
-?>
