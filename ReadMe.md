@@ -120,7 +120,7 @@ define( 'DB_HOST', 'localhost' );
 Ensure authentication keys & salts are set. You can generate fresh ones here:
 https://api.wordpress.org/secret-key/1.1/salt/
 
-## 6. Install Node.js & Dependencies (for theme development)
+## 5. Install Node.js & Dependencies (for theme development)
 
 ### Windows
 
