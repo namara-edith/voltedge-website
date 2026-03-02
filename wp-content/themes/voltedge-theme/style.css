@@ -339,6 +339,7 @@ body {
   min-height: 100vh;
   display: flex;
   align-items: center;
+  justify-content: center;
   overflow: hidden;
   background:
     radial-gradient(ellipse 80% 60% at 70% 50%, rgba(0,123,255,0.08) 0%, transparent 60%),
@@ -379,6 +380,8 @@ body {
   position: relative;
   z-index: 2;
   max-width: 700px;
+  width: 100%;
+  padding: 0 20px;
 }
 
 .vt-hero__badge {
