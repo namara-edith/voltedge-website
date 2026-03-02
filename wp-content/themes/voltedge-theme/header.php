@@ -6,22 +6,20 @@
     <?php wp_head(); ?>
 </head>
 <body <?php body_class(); ?>>
-<header>
-    <?php wp_nav_menu( array(
-    'theme_location' => 'header-menu',
-    'container' => 'nav',
-) );
-?>
-    <nav>
-        <ul>
-            <li><a href="<?php echo site_url('/'); ?>">Home</a></li>
-            <li><a href="<?php echo site_url('/about-us'); ?>">About Us</a></li>
-            <li><a href="<?php echo site_url('/products'); ?>">Products</a></li>
-            <li><a href="<?php echo site_url('/services'); ?>">Services</a></li>
-            <li><a href="<?php echo site_url('/blog'); ?>">Blog</a></li>
-            <li><a href="<?php echo site_url('/contact'); ?>">Contact</a></li>
-            <li><a href="<?php echo site_url('/faq'); ?>">FAQ</a></li>
-        </ul>
-    </nav>
+<header class="site-header">
+    <div class="header-container">
+        <div class="site-branding">
+            <h1 class="site-title"><a href="<?php echo site_url('/'); ?>" rel="home">Voltedge</a></h1>
+        </div>
+        <?php
+            wp_nav_menu( array(
+                'theme_location' => 'header-menu',
+                'menu_class'      => 'primary-menu',
+                'container'       => 'nav',
+                'container_class' => 'main-navigation',
+                'fallback_cb'     => 'wp_page_menu',
+            ) );
+        ?>
+    </div>
 </header>
 <main>

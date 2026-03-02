@@ -8,3 +8,119 @@ Version: 1.0
 License: GNU General Public License v2 or later
 Text Domain: voltedge-theme
 */
+
+/* ============================================
+   HEADER & NAVIGATION STYLES
+   ============================================ */
+
+.site-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.site-branding {
+    flex-shrink: 0;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.site-title a {
+    color: #1a1a1a;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.site-title a:hover {
+    color: #007bff;
+}
+
+.main-navigation {
+    flex-grow: 1;
+    margin-left: 40px;
+}
+
+.primary-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.primary-menu li {
+    position: relative;
+}
+
+.primary-menu a {
+    color: #333333;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 0;
+    transition: color 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.primary-menu a:hover,
+.primary-menu li.current-menu-item > a {
+    color: #007bff;
+    border-bottom-color: #007bff;
+}
+
+.primary-menu li.current-menu-ancestor > a {
+    color: #007bff;
+}
+
+/* Responsive: Mobile Navigation */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 20px;
+    }
+
+    .site-title {
+        font-size: 20px;
+    }
+
+    .main-navigation {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 15px;
+    }
+
+    .primary-menu {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .primary-menu li {
+        width: 100%;
+    }
+
+    .primary-menu a {
+        display: block;
+        padding: 10px 0;
+        border-bottom: 1px solid #eeeeee;
+    }
+}
