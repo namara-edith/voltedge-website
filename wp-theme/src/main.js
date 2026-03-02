@@ -120,4 +120,22 @@ document.addEventListener('DOMContentLoaded', () => {
   initStickyHeader();
   initSmoothScroll();
   initTilt();
+  initGalleryDots();
 });
+
+/* ── Gallery Dot Sync ───────────────────────────────────────── */
+function initGalleryDots() {
+  const dots   = document.querySelectorAll('.vt-gallery__dot');
+  const slides = document.querySelectorAll('.vt-gallery__slide');
+  if (!dots.length || !slides.length) return;
+
+  const CYCLE     = 8000;   // ms per image — matches CSS (24s / 3)
+  const TOTAL     = slides.length;
+  let   current   = 0;
+
+  setInterval(() => {
+    dots[current].classList.remove('vt-gallery__dot--active');
+    current = (current + 1) % TOTAL;
+    dots[current].classList.add('vt-gallery__dot--active');
+  }, CYCLE);
+}

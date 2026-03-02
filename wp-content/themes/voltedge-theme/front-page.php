@@ -14,64 +14,129 @@ get_header(); ?>
   <div class="vt-hero__scanline" aria-hidden="true"></div>
 
   <div class="vt-container vt-hero__inner">
-    <div class="vt-hero__badge">
-      <span class="vt-hero__badge-dot"></span>
-      Next-Gen Electronics
-    </div>
 
-    <h1 class="vt-hero__headline">
-      Welcome to<br>
-      <span class="vt-hero__headline--accent">Voltedge</span><br>
-      Electronics
-    </h1>
+    <!-- ── Left Column: Text Content ── -->
+    <div class="vt-hero__left">
+      <div class="vt-hero__badge">
+        <span class="vt-hero__badge-dot"></span>
+        Next-Gen Electronics
+      </div>
 
-    <p class="vt-hero__sub">
-      Engineering the future one circuit at a time — precision hardware,
-      intelligent systems, and relentless innovation since 2009.
-    </p>
+      <h1 class="vt-hero__headline">
+        Welcome to<br>
+        <span class="vt-hero__headline--accent">Voltedge</span><br>
+        Electronics
+      </h1>
 
-    <div class="vt-hero__actions">
-      <a href="<?php echo esc_url( site_url('/products') ); ?>" class="vt-btn vt-btn--primary">
-        Explore Products
-        <svg class="vt-btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M5 12h14M12 5l7 7-7 7"/>
+      <p class="vt-hero__sub">
+        Engineering the future one circuit at a time — precision hardware,
+        intelligent systems, and relentless innovation since 2009.
+      </p>
+
+      <div class="vt-hero__actions">
+        <a href="<?php echo esc_url( site_url('/products') ); ?>" class="vt-btn vt-btn--primary">
+          Explore Products
+          <svg class="vt-btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="<?php echo esc_url( site_url('/about') ); ?>" class="vt-btn vt-btn--ghost">
+          Our Story
+        </a>
+      </div>
+
+      <div class="vt-hero__stats" aria-label="Company statistics">
+        <div class="vt-hero__stat">
+          <span class="vt-hero__stat-num" data-target="15">0</span><span class="vt-hero__stat-unit">+</span>
+          <span class="vt-hero__stat-label">Years</span>
+        </div>
+        <div class="vt-hero__stat-divider" aria-hidden="true"></div>
+        <div class="vt-hero__stat">
+          <span class="vt-hero__stat-num" data-target="200">0</span><span class="vt-hero__stat-unit">K+</span>
+          <span class="vt-hero__stat-label">Units Shipped</span>
+        </div>
+        <div class="vt-hero__stat-divider" aria-hidden="true"></div>
+        <div class="vt-hero__stat">
+          <span class="vt-hero__stat-num" data-target="98">0</span><span class="vt-hero__stat-unit">%</span>
+          <span class="vt-hero__stat-label">Satisfaction</span>
+        </div>
+      </div>
+
+      <!-- Circuit SVG stays in left column -->
+      <div class="vt-hero__circuit" aria-hidden="true">
+        <svg viewBox="0 0 600 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M50 100 H200 V40 H400 V80 H550"  stroke="#007bff" stroke-width="1.5" opacity="0.4"/>
+          <path d="M50 150 H150 V180 H350 V120 H500 V60" stroke="#00d4ff" stroke-width="1"   opacity="0.25"/>
+          <path d="M100 60  V120 H300 V160 H450"    stroke="#007bff" stroke-width="1"   opacity="0.2"/>
+          <circle cx="200" cy="100" r="5" fill="#007bff" opacity="0.8"/>
+          <circle cx="400" cy="40"  r="5" fill="#00d4ff" opacity="0.8"/>
+          <circle cx="300" cy="160" r="5" fill="#007bff" opacity="0.6"/>
+          <circle cx="150" cy="180" r="5" fill="#00d4ff" opacity="0.6"/>
+          <rect x="380" y="24"  width="32" height="32" rx="2" stroke="#007bff" stroke-width="1.5" opacity="0.5"/>
+          <rect x="130" y="164" width="32" height="32" rx="2" stroke="#00d4ff" stroke-width="1.5" opacity="0.5"/>
         </svg>
-      </a>
-      <a href="<?php echo esc_url( site_url('/about') ); ?>" class="vt-btn vt-btn--ghost">
-        Our Story
-      </a>
-    </div>
-
-    <div class="vt-hero__stats" aria-label="Company statistics">
-      <div class="vt-hero__stat">
-        <span class="vt-hero__stat-num" data-target="15">0</span><span class="vt-hero__stat-unit">+</span>
-        <span class="vt-hero__stat-label">Years</span>
-      </div>
-      <div class="vt-hero__stat-divider" aria-hidden="true"></div>
-      <div class="vt-hero__stat">
-        <span class="vt-hero__stat-num" data-target="200">0</span><span class="vt-hero__stat-unit">K+</span>
-        <span class="vt-hero__stat-label">Units Shipped</span>
-      </div>
-      <div class="vt-hero__stat-divider" aria-hidden="true"></div>
-      <div class="vt-hero__stat">
-        <span class="vt-hero__stat-num" data-target="98">0</span><span class="vt-hero__stat-unit">%</span>
-        <span class="vt-hero__stat-label">Satisfaction</span>
       </div>
     </div>
-  </div>
 
-  <div class="vt-hero__circuit" aria-hidden="true">
-    <svg viewBox="0 0 600 500" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M50 250 H200 V100 H400 V200 H550" stroke="#007bff" stroke-width="1.5" opacity="0.4"/>
-      <path d="M50 350 H150 V450 H350 V300 H500 V150" stroke="#00d4ff" stroke-width="1" opacity="0.25"/>
-      <path d="M100 150 V300 H300 V400 H450" stroke="#007bff" stroke-width="1" opacity="0.2"/>
-      <circle cx="200" cy="250" r="5" fill="#007bff" opacity="0.8"/>
-      <circle cx="400" cy="100" r="5" fill="#00d4ff" opacity="0.8"/>
-      <circle cx="300" cy="400" r="5" fill="#007bff" opacity="0.6"/>
-      <circle cx="150" cy="450" r="5" fill="#00d4ff" opacity="0.6"/>
-      <rect x="380" y="82" width="36" height="36" rx="2" stroke="#007bff" stroke-width="1.5" opacity="0.5"/>
-      <rect x="130" y="432" width="36" height="36" rx="2" stroke="#00d4ff" stroke-width="1.5" opacity="0.5"/>
-    </svg>
+    <!-- ── Right Column: Rotating Image Gallery ── -->
+    <div class="vt-hero__right" aria-label="Featured imagery">
+      <div class="vt-gallery" role="img" aria-label="Voltedge product gallery">
+
+        <!-- Decorative frame corners -->
+        <div class="vt-gallery__corner vt-gallery__corner--tl" aria-hidden="true"></div>
+        <div class="vt-gallery__corner vt-gallery__corner--tr" aria-hidden="true"></div>
+        <div class="vt-gallery__corner vt-gallery__corner--bl" aria-hidden="true"></div>
+        <div class="vt-gallery__corner vt-gallery__corner--br" aria-hidden="true"></div>
+
+        <!-- Slide 1 -->
+        <div class="vt-gallery__slide vt-gallery__slide--1" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=600&fit=crop"
+            alt="Advanced electronics dashboard"
+            width="500"
+            height="600"
+            loading="eager"
+          >
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="vt-gallery__slide vt-gallery__slide--2" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=600&fit=crop"
+            alt="Engineer working on laptop code"
+            width="500"
+            height="600"
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="vt-gallery__slide vt-gallery__slide--3" aria-hidden="true">
+          <img
+            src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=500&h=600&fit=crop"
+            alt="Team collaboration on tech project"
+            width="500"
+            height="600"
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Progress indicators -->
+        <div class="vt-gallery__dots" aria-hidden="true">
+          <span class="vt-gallery__dot vt-gallery__dot--active"></span>
+          <span class="vt-gallery__dot"></span>
+          <span class="vt-gallery__dot"></span>
+        </div>
+
+        <!-- Accent label -->
+        <div class="vt-gallery__label" aria-hidden="true">
+          <span class="vt-gallery__label-dot"></span>
+          Innovation in Focus
+        </div>
+
+      </div>
+    </div>
+
   </div>
 </section>
 
