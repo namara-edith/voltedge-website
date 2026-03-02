@@ -26,6 +26,13 @@ function voltedge_register_menus() {
 }
 add_action('after_setup_theme', 'voltedge_register_menus');
 
+// Custom menu walker to fix menu display
+function voltedge_nav_menu_atts( $atts, $item, $depth ) {
+    $atts['class'] = 'menu-link';
+    return $atts;
+}
+add_filter( 'nav_menu_link_attributes', 'voltedge_nav_menu_atts', 10, 3 );
+
 // Add theme support
 function voltedge_theme_setup() {
     add_theme_support('title-tag');

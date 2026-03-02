@@ -57,37 +57,54 @@ Text Domain: voltedge-theme
     margin-left: 40px;
 }
 
-.primary-menu {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    gap: 30px;
-    align-items: center;
+.main-navigation nav {
+    width: 100%;
 }
 
-.primary-menu li {
-    position: relative;
+.primary-menu,
+ul.primary-menu {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    gap: 30px !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
 }
 
-.primary-menu a {
-    color: #333333;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-    padding: 8px 0;
-    transition: color 0.3s ease;
-    border-bottom: 3px solid transparent;
+.primary-menu li,
+ul.primary-menu li {
+    position: relative !important;
+    display: inline-block !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.primary-menu a,
+ul.primary-menu a,
+.menu-link {
+    color: #333333 !important;
+    text-decoration: none !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    padding: 8px 0 !important;
+    transition: color 0.3s ease !important;
+    border-bottom: 3px solid transparent !important;
+    display: block !important;
 }
 
 .primary-menu a:hover,
-.primary-menu li.current-menu-item > a {
-    color: #007bff;
-    border-bottom-color: #007bff;
+.primary-menu li.current-menu-item > a,
+ul.primary-menu a:hover,
+ul.primary-menu li.current-menu-item > a {
+    color: #007bff !important;
+    border-bottom-color: #007bff !important;
 }
 
-.primary-menu li.current-menu-ancestor > a {
-    color: #007bff;
+.primary-menu li.current-menu-ancestor > a,
+ul.primary-menu li.current-menu-ancestor > a {
+    color: #007bff !important;
 }
 
 /* Responsive: Mobile Navigation */
