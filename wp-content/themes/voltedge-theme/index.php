@@ -1,14 +1,44 @@
 <?php
 /**
- * Voltedge Electronics - Homepage Template
+ * Voltedge Electronics - Blog & Archive Template
  * @package voltedge-theme
  */
 
-get_header(); 
+get_header(); ?>
 
-// Only show homepage content if this is the front page
-if ( is_front_page() && ! is_paged() ) :
-?>
+<div class="vt-container vt-blog-content">
+  <main class="vt-main-content">
+    <?php
+    if ( have_posts() ) :
+      while ( have_posts() ) : the_post(); ?>
+        <article id="post-<?php the_ID(); ?>" <?php post_class('vt-post-item'); ?>>
+          <h2 class="vt-post-title">
+            <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
+          </h2>
+          <div class="vt-post-meta">
+            <span><?php echo get_the_date(); ?></span>
+            <span> | <?php echo get_the_author(); ?></span>
+          </div>
+          <div class="vt-post-excerpt">
+            <?php the_excerpt(); ?>
+          </div>
+          <a href="<?php the_permalink(); ?>" class="vt-link-arrow">Read More</a>
+        </article>
+      <?php endwhile;
+      // Pagination
+      the_posts_pagination( array(
+        'mid_size' => 2,
+        'prev_text' => '&larr; Previous',
+        'next_text' => 'Next &rarr;',
+      ) );
+    else :
+      echo '<p>No posts found.</p>';
+    endif;
+    ?>
+  </main>
+</div>
+
+<?php get_footer(); ?>
 
 <!-- ═══════════════════════════════════════════
      HERO SECTION
