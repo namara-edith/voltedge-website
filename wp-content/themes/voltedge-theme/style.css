@@ -10,6 +10,32 @@ Text Domain: voltedge-theme
 */
 
 /* ============================================
+   GLOBAL STYLES & RESET
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fafafa;
+}
+
+main {
+  background-color: #fff;
+}
+
+/* ============================================
    HEADER & NAVIGATION STYLES
    ============================================ */
 
@@ -794,4 +820,63 @@ body {
   .vt-hero__actions,
   .vt-cta__actions { flex-direction: column; }
   .vt-btn { width: 100%; justify-content: center; }
+}
+
+/* ============================================
+   BLOG/POSTS STYLING
+   ============================================ */
+
+.vt-posts {
+  padding: 3rem 0;
+}
+
+.vt-post-item {
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+
+.vt-post-item:last-child {
+  border-bottom: none;
+}
+
+.vt-post-title {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.vt-post-title a {
+  color: #1a1a1a;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.vt-post-title a:hover {
+  color: #007bff;
+}
+
+.vt-post-meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.vt-post-excerpt {
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.vt-link-arrow {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: gap 0.3s ease;
+}
+
+.vt-link-arrow:hover {
+  gap: 0.75rem;
 }

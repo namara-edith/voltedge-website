@@ -4,7 +4,11 @@
  * @package voltedge-theme
  */
 
-get_header(); ?>
+get_header(); 
+
+// Only show homepage content if this is the front page
+if ( is_front_page() && ! is_paged() ) :
+?>
 
 <!-- ═══════════════════════════════════════════
      HERO SECTION
@@ -273,4 +277,33 @@ get_header(); ?>
   </div>
 </section>
 
-<?php get_footer(); ?>
+<?php 
+// End of is_front_page() conditional
+else :
+?>
+
+<!-- Blog/Archive posts display -->
+<main class="vt-container vt-posts">
+  <?php
+  if ( have_posts() ) :
+    while ( have_posts() ) : the_post(); ?>
+      <article id="post-<?php the_ID(); ?>" <?php post_class('vt-post-item'); ?>>
+        <h2 class="vt-post-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
+        <div class="vt-post-meta">
+          <span><?php echo get_the_date(); ?></span>
+          <span> | <?php echo get_the_author(); ?></span>
+        </div>
+        <div class="vt-post-excerpt">
+          <?php the_excerpt(); ?>
+        </div>
+        <a href="<?php the_permalink(); ?>" class="vt-link-arrow">Read More</a>
+      </article>
+    <?php endwhile;
+  endif;
+  ?>
+</main>
+
+<?php 
+endif; // End of is_front_page() conditional
+get_footer(); 
+?>
