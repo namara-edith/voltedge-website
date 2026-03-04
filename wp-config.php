@@ -20,6 +20,9 @@ define( 'WP_DEBUG', true );
 /** File system method */
 define( 'FS_METHOD', 'direct' );
 
+/** Force voltedge-theme as active theme */
+define( 'WP_DEFAULT_THEME', 'voltedge-theme' );
+
 /** Authentication unique keys and salts */
 // Replace these with fresh keys from https://api.wordpress.org/secret-key/1.1/salt/
 define('AUTH_KEY',         'jHgXl|!R;Q1Mpo+0?3zB/A@|l+X?GmNq-k]pFQOq');
